@@ -276,10 +276,6 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=VXVXSHFC
 
-[GeneratedDocument1]
-DocumentPath=Project Outputs for RepliClay\struct.NET
-DItemRevisionGUID=
-
 [Configuration1]
 Name=Sources
 ParameterCount=0
@@ -1224,6 +1220,15 @@ UpdateCurrentModels=1
 SelectedOnly=0
 UpdateVariants=1
 PartTypes=0
+
+[NetInfos]
+Net1=NetName=NetFA1_2|NetColor=$006E6EFF
+Net2=NetName=+BBB_3.3V|NetColor=$0000BE00
+Net3=NetName=I2C2_SCL|NetColor=$00FF6E6E
+Net4=NetName=+5V|NetColor=$00FF6EFF
+Net5=NetName=VIN_12_24V|NetColor=$006E6EFF
+Net6=NetName=I2C2_SDA|NetColor=clYellow
+Net7=NetName=+3.3V|NetColor=$006EFF6E
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|Confirm=-1|UseName=-1|InclAllRules=0
